@@ -1,0 +1,28 @@
+{"timestamp": "2026-12-26T15:01:22.610Z", "action": "Checked PC-12291 for prior solutions and located Titov 8684."}
+{"timestamp": "2026-12-26T15:01:35.087Z", "action": "Retrieved the prior guide and compared the scope."}
+{"timestamp": "2026-12-26T15:01:45.348Z", "action": "Opened the pinned proof and Royle and Sokal Appendix B."}
+{"timestamp": "2026-12-26T15:02:03.136Z", "action": "Compared the fixed-point parameters and terminal equations."}
+{"timestamp": "2026-12-26T15:07:10.343Z", "action": "Scanned binary critical orbits on the unit multiplier circle."}
+{"timestamp": "2026-12-26T15:07:20.357Z", "action": "Examined large orbit norms, testing a potential obstacle to modulus bounds."}
+{"timestamp": "2026-12-26T15:07:26.079Z", "action": "Located close approaches to the desired value near multiplier one."}
+{"timestamp": "2026-12-26T15:08:11.772Z", "action": "Checked the initial iterate and the critical point convention."}
+{"timestamp": "2026-12-26T15:08:43.149Z", "action": "Explored inverse branches of the parabolic map."}
+{"timestamp": "2026-12-26T15:08:50.664Z", "action": "Compared binary real inverse branches with complex higher-branching examples."}
+{"timestamp": "2026-12-26T15:11:40.942Z", "action": "Rechecked the public card and issue status."}
+{"timestamp": "2026-12-26T15:12:13.327Z", "action": "Tested the predicted angular and radial scales using high-precision forward-backward matching."}
+{"timestamp": "2026-12-26T15:12:46.668Z", "action": "Inspected the four branching factors and the convergence of the scaled real parts."}
+{"timestamp": "2026-12-26T15:14:06.572Z", "action": "Wrote the parabolic coordinates, restart bound and cancellation estimate."}
+{"timestamp": "2026-12-26T15:14:59.800Z", "action": "Completed the nonlinear estimate, root construction and binary exclusion proof."}
+{"timestamp": "2026-12-26T15:15:49.125Z", "action": "Generated proposed disk centers to test independently."}
+{"timestamp": "2026-12-26T15:16:15.929Z", "action": "Certified twelve simple roots and tested four altered inputs with interval arithmetic."}
+{"timestamp": "2026-12-26T15:16:29.062Z", "action": "Checked the rendered formulas and recurrence."}
+{"timestamp": "2026-12-26T15:17:10.988Z", "action": "Made the all-branching radial upper estimate explicit and rebuilt the proof."}
+{"timestamp": "2026-12-26T15:18:18.497Z", "action": "Recorded the separate roots-of-unity check and the analytical limitations."}
+{"timestamp": "2026-12-26T15:19:33.684Z", "action": "Explored limiting imaginary heights from nonprincipal inverse branches."}
+{"timestamp": "2026-12-26T15:20:28.036Z", "action": "Tested bounds on a larger region of inverse starting points."}
+{"timestamp": "2026-12-26T15:21:07.366Z", "action": "Estimated the loss in replacing complex iteration by one-dimensional inequalities."}
+{"timestamp": "2026-12-26T15:23:55.716Z", "action": "Tested the three-corner comparison for the logarithmic mean by complex ball arithmetic."}
+{"timestamp": "2026-12-26T15:24:23.608Z", "action": "Adapted the rational interval recurrence and checked the three-corner margins."}
+{"timestamp": "2026-12-26T15:26:57.244Z", "action": "Extended the strict exclusion to every branching factor via limiting orbits."}
+{"timestamp": "2026-12-26T15:27:28.536Z", "action": "Checked the strengthened proof and compared independent estimates."}
+{"timestamp": "2026-12-26T15:27:57.775Z", "action": "Updated scope and reproduction details for the all-branching exclusion."}
